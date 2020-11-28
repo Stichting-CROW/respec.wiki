@@ -1,0 +1,34 @@
+RFC 2119 definieert voor het Engels sleutelwoorden voor normatieve documenten (specificaties of standaarden). 
+Daarmee begeleid je de interpretatie bij het implementeren van de specificatie.
+Dit is geen vertaling, maar een interpretatie in het Nederlands, aan de hand van het Duitse (https://goo.gl/6QZH4J).
+
+Definitie
+---------
+
+MOET
+    alsook "NODIG" en "VEREIST" beschrijven een absolute vereiste van de specificatie.
+    (Komt overeen met MUST, REQUIRED, SHALL; MUSS, ERFORDERLICH, NÖTIG.)
+
+MAG NIET
+    en "VERBODEN" beschrijven een absoluut verbod van de specificatie.
+    (Komt overeen met MUST NOT, SHALL NOT; DARF NICHT, VERBOTEN.)
+
+ZOU MOETEN
+    en "AANBEVOLEN" geven een sterke wens aan, tenzij er een valide reden is om in een specifiek geval af te wijken. 
+    De volledige implicaties daarvan MOETEN zorgvuldig gewogen zijn voordat er afgeweken wordt.
+    (Komt overeen met SHOULD, RECOMMENDED; SOLL, EMPFOHLEN.)
+
+ZOU NIET MOETEN
+    en "NIET AANBEVOLEN" geven een ongewenste omstandigheid, waarvan volledige implicaties daarvan zorgvuldig gewogen MOETEN zijn voordat het in een specifiek geval toegestaan is. 
+    (Komt overeen met SHOULD NOT, NOT RECOMMENDED; SOLL NICHT, NICHT EMPFOHLEN.)
+
+KAN
+    alsook "MOGEN", "OPTIONEEL", "NIET NODIG" en "NIET VEREIST" geven aan dat dit onderdeel daadwerkelijk optioneel is.
+    De ene aanbieder kan dit onderdeel dan wel implementeren en de ander niet. 
+    Een aanbieder die een dergelijke optie niet heeft geïmplementeerd, MOET kunnen omgaan met een aanbieder die dat wel heeft gedaan. 
+    En vice-versa.
+    (Komt overeen met MAY, OPTIONAL en NOT REQUIRED; DARF, KANN, NICHT NÖTIG, OPTIONAL.)
+
+Aanwijzing voor het Nederlands: 
+Deze woorden MOGEN verbogen en vervoegd worden. 
+"NIET" kan met "GEEN" vervangen worden, zoals dat gebruikelijk is het Nederlands.
