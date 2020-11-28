@@ -6,7 +6,7 @@ Definitie
 ---------
 
 MOET
-    alsook "NODIG" en "VEREIST" beschrijven een absolute vereiste van de specificatie.
+    alsook "VEREIST" beschrijven een absolute vereiste van de specificatie.
     (Komt overeen met MUST, REQUIRED, SHALL; MUSS, ERFORDERLICH, NÖTIG.)
 
 MAG NIET
@@ -23,7 +23,7 @@ ZOU NIET MOETEN
     (Komt overeen met SHOULD NOT, NOT RECOMMENDED; SOLL NICHT, NICHT EMPFOHLEN.)
 
 KAN
-    alsook "MOGEN", "OPTIONEEL", "NIET NODIG" en "NIET VEREIST" geven aan dat dit onderdeel daadwerkelijk optioneel is.
+    alsook "MOGEN", "OPTIONEEL" en "NIET VEREIST" geven aan dat dit onderdeel daadwerkelijk optioneel is.
     De ene aanbieder kan dit onderdeel dan wel implementeren en de ander niet. 
     Een aanbieder die een dergelijke optie niet heeft geïmplementeerd, MOET kunnen omgaan met een aanbieder die dat wel heeft gedaan. 
     En vice-versa.
