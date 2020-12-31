@@ -1,7 +1,7 @@
 specType | Documenttype | Opmerkingen
 |--|--|--|
-**api** | API-specificatie, berichtenmodel
+**api** | API-specificatie, berichtenmodel | `specStatus` verplicht.
 **doc** | document
 **hr** | handreiking
-**im** | informatiemodel
+**im** | informatiemodel | `specStatus` verplicht.
 **rl** | richtlijn, presentatiemodel
