@@ -9,4 +9,5 @@ Op [hun wiki](https://github.com/w3c/respec/wiki) alsmede [Respec.org](http://re
 ## Aanpassingen
 
 Er zijn enkele aanpassingen gedaan op ReSpec voor CROW. 
-Deze wiki beschrijft deze via de kopjes hier rechts.
+Configuratie-opties die specifiek voor W3C-processen zijn bijvoorbeeld weggehaald. 
+
