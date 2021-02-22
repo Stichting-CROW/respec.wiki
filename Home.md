@@ -7,9 +7,10 @@ De ReSpec-publicatie-architectuur bij CROW bestaat uit drie repositories.
 
 1. [stichting-crow.github.io][ghio-repo]  
    Configureerbare startpagina voor standaarden en technische documenten. 
-   Host ook ondersteunende bestanden voor ReSpec.
 1. [respec][respec-repo]  
-   Bevat de JavaScript-code waarmee de ReSpec in CROW-stijl gemaakt wordt.
+   Host de ReSpec JavaScript-code.
+1. [tr-design][tr-design]  
+   Host ook ondersteunende bestanden (CSS) voor ReSpec.
 1. [respec-template][template-repo]  
    Bevat een sjabloon om snel een specificatie in CROW-ReSpec-stijl te maken.
    Dit sjabloon wordt gekopieerd naar nieuwe repos waarin de specificaties zelf komen.
@@ -17,6 +18,7 @@ De ReSpec-publicatie-architectuur bij CROW bestaat uit drie repositories.
 [ghio-repo]: https://github.com/stichting-crow/stichting-crow.github.io
 [respec-repo]: https://github.com/stichting-crow/respec
 [template-repo]: https://github.com/stichting-crow/respec-template
+[tr-design-repo]: https://github.com/stichting-crow/tr-design
 
 GitHub Pages maakt eerst de pagina's en subpagina's van stichting-crow/stichting-crow.github.io.
 Vervolgens overschrijft het de pagina's en subpagina's die uit andere repo's komen (die GitHub Pages aan hebben staan).
