@@ -9,15 +9,19 @@ Dit is een samenvatting van wat beschreven staat op [respec.org/docs/](https://r
 ## Kopjes en paragrafen
 
 Paragrafen maak je door een lege witregel tussen tekst te zetten.
+Omgekeerd betekent dat je een enter achter elke (bij)zin kunt zetten, zodat de leesbaarheid in Git beter wordt,
+zonder dat dit uitmaakt voor de weergegeven tekst.
 Kopjes maak je door voor een regel een `#` te zetten.
 Het volgende niveau kopje maak je met een `##`, etc.
 
 ```
-## Kopjes en paragrafen.
+## Vlees noch vis
 
-Paragraaf 1. Hier gaan we het niet hebben over vlees.
+Dit is een paragraaf.
+Hier gaan we het niet hebben over vlees.
 
-Paragraaf 2. Hier gaan we het niet hebben over vis.
+Dit is ook een paragraaf.
+Hier gaan we het niet hebben over vis.
 ```
 
 ## Lijsten
@@ -32,7 +36,7 @@ In de eerste twee kun je ook sublijsten aangeven, door de sublijst in te laten s
 1. De geordende lijst schrijf je
 1. met punten achter een cijfer.
 1. Het daadwerkelijke getal maakt
-4. niet uit.
+1. niet uit.
 ```
 
 ```md
@@ -43,23 +47,94 @@ In de eerste twee kun je ook sublijsten aangeven, door de sublijst in te laten s
 
 ```html
 <dl>
-<dt>Term in een definitielijst
-<dd>Dit is de betekenis van de term.
-<dt>Volgende term
-<dd>Diens betekenis
-</dd><!-- De laaste dd (definitie) moet je afsluiten met </dd> -->
+  <dt>Term in een definitielijst</dt>
+  <dd>Dit is de betekenis van de term.</dd>
+  <dt>Volgende term</dt>
+  <dd>Diens betekenis</dd>
+  <!-- De laaste dd (definitie) moet je afsluiten met </dd> -->
 </dl>
 ```
 
+Als de geordende lijst een algoritme beschrijft, gebruik dan `<ol class="algorithm">`.
+Als de `<dl>` definiërend is, gebruik dan `<dl class="def">`.
+
 ## Tabellen
+
+```md
+| Sleutelwoord   | Betekenis      |
+| -------------- | -------------- |
+| Rij 1          | Rij 1, kolom 2 |
+| Rij 2          | Rij 2, kolom 2 |
+| { .data .def } |
+```
+
+In de laatste rij, eerste kolom is het mogelijk om opmaakcommando's (CSS klasses) mee te geven tussen `{ }`.
+
+| Sleutelwoord | Betekenis                           |
+| ------------ | ----------------------------------- |
+| `.data`      | Voor tabellen die data bevatten.    |
+| `.def`       | Voor tabellen die zaken definiëren. |
 
 ## Code
 
+Sleutelwoorden, zoals klassenamen of identifiers, kun je met ` ` ` aangeven.
+Wanneer de code meer dan 1 regel lang is, gebruik je codefences, met drie backticks:
+
+    ```py
+    def hello(name: str): return f"hello {name}"
+    ```
+
+Ondersteunde taalidentifier (`py` in bovenstaande voorbeeld) zijn:
+
+- js
+- json
+- ttl
+- sparql
+- css
+- html
+
+## Citaten, notities, voorbeelden, opmerkingen
+
+Citaten maak je met `> ` voorafgaand aan de regel.
+In een citaat kun je vervolgens weer alle opmaak gebruiken.
+De markdownopmaak van een citaat kun je (bij het CROW-profiel) ook gebruiken voor een voorbeeld, notitie of opmerking.
+Zie de tabel hieronder:
+
+| TYPE       | Betekenis                                             |
+| ---------- | ----------------------------------------------------- |
+| NOTE       | Notitie                                               |
+| EXAMPLE    | Voorbeeld van hoe het moet                            |
+| ILLEGAL    | Voorbeeld van hoe het niet moet                       |
+| ADVISEMENT | Advies of opmerking                                   |
+| ISSUE      | Melding in de GitHub issue tracker, nummer met #\_\_. |
+
+```
+> TYPE #nummer "titel"
+```
+
 ## Links en verwijzingen
+
+Linkjes naar andere webpagina's maak je zo: `[beschrijvende tekst](doel)`.
+De beschrijvende tekst moet niet "klik hier" of dergelijk zijn.
+
+Verwijzingen naar bronnen in de bronnenlijst, naar standaarden, etc. geschiedt door middel van
+`[[SPEC-ID]]`, waarbij `SPEC-ID` de code is van een refentie die je op https://www.specref.org/ vindt
+of aan ReSpec's `metadata.json` toevoegt:
+
+```json
+  localBiblio: {
+    WEREWOLF: {
+      title: "Tremble Puny Villagers",
+      href: "https://w3.org/werewolf",
+      status: "RSCND",
+      publisher: "W3C",
+    },
+  }
+```
 
 # Presentationele opmaak
 
-| Markdown                    | Resultaat                  |
-| --------------------------- | -------------------------- |
-| `**vetgedrukt**, _cursief_` | **vetgedrukt**, _cursief_. |
-```
+| Markdown         | Resultaat      |
+| ---------------- | -------------- |
+| `**vetgedrukt**` | **vetgedrukt** |
+| `_cursief_`      | _cursief_      |
