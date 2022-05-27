@@ -15,12 +15,12 @@ De waardes in bovenstaande notatie worden hieronder beschreven.
 - Dit is een selectie van de configuratieopties; zie ook de documentatie van [ReSpec](https://respec.org/docs/)
 
 | Veld                  | Waarde                           | Opmerkingen                                                                                                                     |
-| --------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --- |
+| --------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | `subtitle?`           | `"vrije tekst"`                  |                                                                                                                                 |
 | `shortName`           | `"repo/doc"`                     | naam van de repository/korte naam van het document                                                                              |
 | `publishDate?`        | `"2022-06-21"`                   | publicatiedatum van deze versie. Automagisch gevuld indien niet aangegeven.                                                     |
 | **Status en type**    |
-| `specStatus`          | `"DOC"`, `"DRAFT"`, `"WD"`       | [Toegstane `specStatus`sen](specStatus.md)                                                                                      |     |
+| `specStatus`          | `"DOC"`, `"DRAFT"`, `"WD"`       | [Toegstane `specStatus`sen](specStatus.md)                                                                                      |
 | `specType?`           | `"vrije tekst"`                  | Vrije tekst, documentsoort, zoals `"API-documentatie"`, `"aanbeveling"`                                                         |
 | `license`             | `"cc0"`, `"cc-by"`, `"cc-by-sa"` | Kies een licentie, of geef aan met een `{name, name_nl, short, url}`-object                                                     |
 | `copyrightStart?`     | `"2015"`                         |
