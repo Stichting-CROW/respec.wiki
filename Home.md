@@ -1,37 +1,43 @@
-Met ReSpec maak je online gestructureerde documentatie. 
+Met ReSpec maak je online gestructureerde documentatie.
 Bijvoorbeeld over datastandaarden of gegevenprofielen.
 
 ## Architectuur ReSpec
 
-De ReSpec-publicatie-architectuur bij CROW bestaat uit drie repositories.
+De ReSpec-publicatie-architectuur bij CROW bestaat uit deze repositories.
 
-1. [stichting-crow.github.io][ghio-repo]  
-   Configureerbare startpagina voor standaarden en technische documenten. 
-1. [respec][respec-repo]  
-   Host de ReSpec JavaScript-code.
-1. [respec-design][tr-design-repo]  
-   Host ook ondersteunende bestanden (CSS) voor ReSpec.
-1. [respec-template][template-repo]  
-   Bevat een sjabloon om snel een specificatie in CROW-ReSpec-stijl te maken.
+1. [stichting-crow/stichting-crow.github.io][stichting-crow.github.io]
+
+   Configureerbare startpagina voor standaarden en technische documenten.
+   `docs.crow.nl` is geconfigureerd als de URL voor deze voorkant.
+
+1. [stichting-crow/respec][respec]
+
+   Host de ReSpec JavaScript-code, met een Stichting-CROW profiel.
+   Laad deze met `https://cdn.jsdelivr.net/gh/stichting-crow/respec@latest/builds/respec-stichting-crow.js`.
+
+1. [stichting-crow/respec-design][respec-design]
+
+   Host ook ondersteunende bestanden (CSS) voor ReSpec, met aanvullingen voor het Stichting-CROW profiel.
+
+1. [stichting-crow/respec-repo-template][respec-repo-template]
+
+   Bevat een _GitHub-repository_-sjabloon om snel een specificatie in CROW-ReSpec-stijl te maken.
    Dit sjabloon wordt gekopieerd naar nieuwe repos waarin de specificaties zelf komen.
+   Het werkt samen stichting-crow/respec-document-template.
 
-[ghio-repo]: https://github.com/stichting-crow/stichting-crow.github.io
-[respec-repo]: https://github.com/stichting-crow/respec
-[template-repo]: https://github.com/stichting-crow/respec-template
-[tr-design-repo]: https://github.com/stichting-crow/respec-design
+1. [stichting-crow/respec-document-template][respec-document-template]
 
-GitHub Pages maakt eerst de pagina's en subpagina's van stichting-crow/stichting-crow.github.io.
-Vervolgens overschrijft het de pagina's en subpagina's die uit andere repo's komen (die GitHub Pages aan hebben staan).
+   Bevat het _cookiecutter_-sjabloon om snel een specificatie in CROW-ReSpec-stijl te maken.
+   Dit sjabloon wordt uitgevoerd bij bestaande of nieuwe repositories, door middel van _GitHub Actions_.
 
-## Hoe werken met `Stichting-CROW/respec`
-
-Deze versie van `w3c/respec` is aangepast voor CROW.
-Met titels in het Nederlands en opmaak volgens de huisstijl.
-
-Zie voor [uitleg van ReSpec](http://respec.org) aldaar.
+[stichting-crow.github.io]: https://github.com/stichting-crow/stichting-crow.github.io
+[respec]: https://github.com/stichting-crow/respec
+[respec-repo-template]: https://github.com/stichting-crow/respec-repo-template
+[respec-design]: https://github.com/stichting-crow/respec-design
+[respec-document-template]: https://github.com/stichting-crow/respec-document-template
 
 ## Aanpassingen
 
-Er zijn enkele aanpassingen gedaan op ReSpec voor CROW. 
-Configuratie-opties die specifiek voor W3C-processen zijn bijvoorbeeld weggehaald. 
+Er zijn enkele aanpassingen gedaan op ReSpec voor CROW.
+Configuratie-opties die specifiek voor W3C-processen zijn bijvoorbeeld weggehaald.
 De pagina's in de zijbalk beschrijven de configuratieopties.
