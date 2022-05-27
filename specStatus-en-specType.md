@@ -15,4 +15,7 @@
   - `IR`: Referentieversie, t.b.v. bijv. een review. 
   - `REG`: Register, zoals bijv. van cursusdeelnemers, implementaties, etc.
 
-Bij `CR`, `PR`, `OR`, `IR` moet bij `reviewDateEnd` een datum aangegeven worden: dat is de daarom tot wanneer reviewcommentaar doorgegeven kan worden.
+Bij `CR`, `PR`, `OR`, `IR` moet bij **`reviewDateEnd`** een datum aangegeven worden: dat is de daarom tot wanneer reviewcommentaar doorgegeven kan worden.
+
+In `specType` geef je het soort document aan. (Niet verplicht).
+
