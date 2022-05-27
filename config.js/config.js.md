@@ -1,4 +1,4 @@
-Naast het `index.html`-bestand, bevindt zich een `config.js`-bestand. 
+Naast het `index.html`-bestand, bevindt zich een `metadata.js`-bestand. 
 Dit configuratiebestand bevat alle metadata nodig om de ReSpec weer te geven. 
 
 ```js
@@ -11,29 +11,42 @@ var respecConfig =
 De waardes in bovenstaande notatie worden hieronder beschreven. 
 
 - Datums zijn altijd in omgekeerde volgorde: `JJJJ-MM-DD`.
-- Velden met een sterretje* zijn verplicht.
+- Velden met een `?` zijn optioneel.
+- Dit is een selectie van de configuratieopties; zie ook de documentatie van [ReSpec](https://respec.org/docs/)
 
-Veld|Waarde|Opmerkingen
-|--|--|--|
-subtitle |string|ondertitel
-**Status en type**|
-specType* |string|[zie specType](specType.md)
-specStatus |string|[zie specStatus](specStatus.md)
-specStatusHist |string|[zie specStatusHist](specStatusHist.md)
-**Verwijzingen**|
-shortName* |string|korte naam van het document
-pubDomain* |string|korte naam van het project cq. van de repo
-publishDate |date|publicatiedatum van deze versie
-**Bronvermelding**|
-editors* |list\[Person]|Een subobject met een `name` is verplicht. Redacteurs zijn gebruikelijker dan auteurs. [zie respec/Person][Person]
-authors |list\[Person]|Een subobject met een `name` is verplicht. Redacteurs zijn gebruikelijker dan auteurs. [zie respec/Person][Person]
-**Meedoen**|
-github | string|verwijzing naar GitHub repo waar dit document zich bevindt. Wanneer in deze repo geen commentaar wordt bijgehouden, voeg dan ook `issueBase` en `pullsBase` toe.
-issueBase | string|verwijzing naar URL voor commentaar. Automatisch ingevuld aan de hand van `github`.
-pullsBase | string|verwijzing naar URL voor wijzigingsvoorstellen. Automatisch ingevuld aan de hand van `github`.
-**Levensloop**|
-previousPublishDate |date|publicatiedatum van voorgaande document. Verplicht bij `specStatus == api, im`
-previousStatus |date|specStatus van voorgaande document. Verplicht bij `specStatus == api, im`
-replacement |string|verwijzing naar vervangende versie. Verplicht wanneer `specStatusHist == repl`.
+| Veld                  | Waarde                           | Opmerkingen                                                                                                                     |
+| --------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --- |
+| `subtitle?`           | `"vrije tekst"`                  |                                                                                                                                 |
+| `shortName`           | `"repo/doc"`                     | naam van de repository/korte naam van het document                                                                              |
+| `publishDate?`        | `"2022-06-21"`                   | publicatiedatum van deze versie. Automagisch gevuld indien niet aangegeven.                                                     |
+| **Status en type**    |
+| `specStatus`          | `"DOC"`, `"DRAFT"`, `"WD"`       | [Toegstane `specStatus`sen](specStatus.md)                                                                                      |     |
+| `specType?`           | `"vrije tekst"`                  | Vrije tekst, documentsoort, zoals `"API-documentatie"`, `"aanbeveling"`                                                         |
+| `license`             | `"cc0"`, `"cc-by"`, `"cc-by-sa"` | Kies een licentie, of geef aan met een `{name, name_nl, short, url}`-object                                                     |
+| `copyrightStart?`     | `"2015"`                         |
+| **Bronvermelding**    |
+| `editors`             | list\[Person]                    | Een subobject met een `name` is verplicht. Redacteurs zijn gebruikelijker dan auteurs. Zie [respec.org#person].                 |
+| `authors?`            | list\[Person]                    | Een subobject met een `name` is verplicht. Redacteurs zijn gebruikelijker dan auteurs. Zie [respec.org#person].                 |
+| `localBiblio?`        | `CITEKEY: {title, ...}`          | Een dict van bibliografische elementen. Zie hieronder en [SpecRef].                                                             |
+| **Meedoen**           |
+| `github?`             | `"github-url"`                   | verwijzing naar GitHub repo waar dit document zich bevindt. Gebruik `issueBase`, `pullsBase` als Issues en PR's afwijkend zijn. |
+| `hypothesisComments?` | `true`, `false`                  | Accepteer commentaar per _Hypothes.is_. Bedoeld voor bij referentieversies.                                                     |
+| `emailComments?`      | `"email-adres"`                  | Accepteer commentaar per e-mail. Bedoeld voor bij referentieversies.                                                            |
+| **Levensloop**        |
+| `prevVersion?`        | `"volledige-url"`                | volledige URL van voorgaande document, zoals de consultatieversie bij een definitieve publicatie.                               |
 
-[Person]: https://respec.org/docs/#person
+```json
+{
+  "title": "Historie van mejuffrouw Sara Burgerhart",
+  "href": "https://example.org/",
+  "pages": "12-15",
+  "publisher": "Isaac van Cleef",
+  "date": "1777",
+  "isbn": "0000-0000-0000",
+  "authors": ["Betje Wolff", "Aagje Deken"],
+  "etAl": false
+}
+```
+
+[respec.org#person]: https://respec.org/docs/#person
+[specref]: https://github.com/tobie/specref/blob/main/schemas/reference.json
