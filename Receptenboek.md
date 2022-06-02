@@ -35,4 +35,4 @@ Verwijs naar figuren met het `id`, met `[[[#fig-vijgen]]]`.
 
 Een lijst van figuren genereert Respec op de plek van `<section id="tof"></section>`.
 
-
+Een figuur die naast de tekst moet staan, en niet tussen paragrafen, start met `<figure class="sidefigure" ...`.
