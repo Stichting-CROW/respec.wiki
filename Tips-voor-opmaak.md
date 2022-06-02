@@ -74,6 +74,7 @@ In de laatste rij, eerste kolom is het mogelijk om opmaakcommando's (CSS klasses
 | ------------ | ----------------------------------- |
 | `.data`      | Voor tabellen die data bevatten.    |
 | `.def`       | Voor tabellen die zaken definiëren. |
+| `.index`     | Voor tabellen die eigenschappen, e.d. opsommen. |
 
 ## Code
 
