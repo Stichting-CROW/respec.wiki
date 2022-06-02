@@ -24,7 +24,7 @@ Beschrijving van het objecttype.
 
 ## Afbeelding met titel (caption)
 
-``
+```html
 <figure id="fig-vijgen">
   <img src="vijgen.svg" alt="Twee opengesneden vijgen, met de tekst 'fig'" />
   <figcaption>Twee vijgen</figcaption>
