@@ -30,11 +30,18 @@ De ReSpec-publicatie-architectuur bij CROW bestaat uit deze repositories.
    Bevat het _cookiecutter_-sjabloon om snel een specificatie in CROW-ReSpec-stijl te maken.
    Dit sjabloon wordt uitgevoerd bij bestaande of nieuwe repositories, door middel van _GitHub Actions_.
 
+1. [stichting-crow/respec-workflows-template][respec-workflows-template]
+
+   Bevat het _cookiecutter_-sjabloon voor de GitHub Actions workflows.
+   Dit sjabloon wordt uitgevoerd bij nieuwe repositories, door stichting-crow/respec-repo-template.
+   In bestaande repo's kan het helpen met het upgraden naar de laatste stand der automatisering.
+
 [stichting-crow.github.io]: https://github.com/stichting-crow/stichting-crow.github.io
 [respec]: https://github.com/stichting-crow/respec
 [respec-repo-template]: https://github.com/stichting-crow/respec-repo-template
 [respec-design]: https://github.com/stichting-crow/respec-design
 [respec-document-template]: https://github.com/stichting-crow/respec-document-template
+[respec-workflows-template]: https://github.com/Stichting-CROW/respec-workflows-template
 
 ## Aanpassingen
 
