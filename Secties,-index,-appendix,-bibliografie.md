@@ -25,5 +25,20 @@ Er zijn ook speciale secties, die wat speciaals betekenen voor ReSpec of die ReS
 Een bibliografie wordt automatisch toegevoegd, als je termen citeert.
 Via [SpecRef](https://www.specref.org/) kun je webnormen opzoeken en citeren als `[[citeersleutel]]`.
 Is de bron hierin niet te vinden?
-Stel dan de bibliografie samen door in `metadata.js` onder `localBiblio` de bronnen toe te voegen, volgens [een specifiek formaat](https://respec.org/docs/#localBiblio).
+Stel dan de bibliografie samen door in `config.js` onder `localBiblio` de bronnen toe te voegen, volgens [een specifiek formaat](https://respec.org/docs/#localBiblio).
 
+```js
+var respecConfig = { 
+  shortName: "imbor/conceptueel-model",
+  localBiblio: {
+    nen2660: {
+      "title": "NEN 2660-2: Regels voor informatiemodellering van de gebouwde omgeving", 
+      ...
+    }
+  },
+  ...
+```
+
+```md
+... gebruikmakend van een _Fysiek Object_ [[nen2660]], dat ...
+```
