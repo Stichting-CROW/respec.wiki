@@ -108,6 +108,8 @@ Zie de tabel hieronder:
 | ILLEGAL    | Voorbeeld van hoe het niet moet                       |
 | ADVISEMENT | Advies of opmerking                                   |
 | ISSUE      | Melding in de GitHub issue tracker, nummer met #\_\_. |
+| EDNOTE     | Editorial note = redactionele opmerking.              |
+| DEF        | Bedoeld voor een definitie, vereist nog `<dfn>` etc.  |
 
 ```
 > TYPE #nummer "titel"
