@@ -135,6 +135,33 @@ of aan ReSpec's `metadata.json` toevoegt:
   }
 ```
 
+## Licentie
+
+Er zijn een aantal ingebouwde standaardlicenties, geschikt voor open documentatie.
+Als je onderdelen van Wikipedia herbruikt, is dat onder CC BY-SA.
+Als je het niet weet, maar het open wil laten zijn: CC BY.
+Als je het echt niet weet, laat je adviseren.
+
+CC0 plaatst de documentatie in het publieke domein.
+
+| ID           | URL                                                |
+| ------------ | -------------------------------------------------- |
+| `"cc-by"`    | https://creativecommons.org/licenses/by/4.0/       |
+| `"cc-by-sa"` | https://creativecommons.org/licenses/by-sa/4.0/    |
+| `"cc0"`      | https://creativecommons.org/publicdomain/zero/1.0/ |
+
+Om een aangepaste licentie te gebruiken, voeg dan in `config.js` het volgende toe.
+Open licenties worden aanbevolen.
+
+```json
+  license: {
+    name: "Name of license, visible on hover",
+    name_nl: "Naam van licentie, uitleg bij `short` titel",
+    url: "", // link naar licentie, laat `""` bij licenties zonder webadres
+    short: "copyright"
+  },
+```
+
 # Presentationele opmaak
 
 | Markdown         | Resultaat      |
